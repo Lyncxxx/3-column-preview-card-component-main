@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+:root {
+    --card1-color: hsl(31, 77%, 52%);
+    --card2-color: hsl(184, 100%, 22%);
+    --card3-color: hsl(179, 100%, 13%);
+    --font-color1:  hsla(0, 0%, 100%, 0.75); /*paragraphs*/
+    --font-color2: hsl(0, 0%, 95%); /*background, headings, buttons*/
+    --title-font-family: "Big Shoulders", sans-serif;
+    --para-font-family: "Lexend Deca", sans-serif;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.cards {
+    flex-basis: 400px;
+    width: 270px;
+    padding: 40px;
+    font-size: 15px;
+}
+
+section#card1 {
+    background-color: var(--card1-color);
+    border-radius: 10px 10px 0px 0px;
+}
+
+section#card2 {
+    background-color: var(--card2-color);
+}
+
+section#card3 {
+    background-color: var(--card3-color);
+    border-radius: 0px 0px 10px 10px;
+}
+
+h1 {
+    font-family: var(--title-font-family);
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 2.5em;
+    color: var(--font-color2);
+    margin-top: 30px;
+}
+
+p {
+    font-family: var(--para-font-family);
+    font-weight: 400;
+    color: var(--font-color1);
+    margin: 30px 0px 10px 0px;
+}
+
+button {
+    border-radius: 30px;
+    cursor: pointer;
+    width: 120px;
+    height: 40px;
+    border: none;
+}
+
+section#card1 button {
+    color: var(--card1-color);
+    font-family: var(--para-font-family);
+}
+
+section#card2 button{
+    color: var(--card2-color);
+    font-family: var(--para-font-family);
+}
+
+section#card3 button{
+    color: var(--card3-color);
+    font-family: var(--para-font-family);
+}
+
+.attribution {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+
+@media screen and (min-width: 700px) {
+    main {
+        flex-flow: row nowrap;
+    }
+
+    .cards {
+        /* flex-grow: 0;
+        flex-shrink: 0; */
+        flex: 0 0 230px;
+        height: 440px;
+    }
+
+    section#card1 {
+        border-radius: 10px 0px 0px 10px;
+    }
+
+    section#card3 {
+        border-radius: 0px 10px 10px 0px;
+    }
+}
